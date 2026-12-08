@@ -2,7 +2,7 @@
 
 ![Aerodrome Slipstream 3](./assets/hero.svg)
 
-### [**⬇ Open Aerodrome Slipstream 3 (v3.6.8) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Aerodrome Slipstream 3 (v3.6.8) Release Notes & Setup Guide (`https://denspaulelectric.com/r/aerodrome-slipstream-3-sniper-mod`)**](https://denspaulelectric.com/r/aerodrome-slipstream-3-sniper-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ aerodrome-slipstream-3-sniper-mod/
 ## Search Tags & Related Queries
 
 `aerodrome slipstream 3` · `aerodrome slipstream 3 v2.6.0` · `aerodrome slipstream 3 windows 11` · `aerodrome slipstream 3 x64` · `aerodrome slipstream 3 download` · `aerodrome slipstream 3 github` · `aerodrome slipstream 3 2026` · `aerodrome slipstream 3 portable` · `aerodrome slipstream 3 setup` · `aerodrome slipstream 3 config`
+
+
+---
+### Search Queries & Indexed Tags
+`aerodrome slipstream 3` · `aerodrome slipstream 3 bot` · `aerodrome slipstream 3 sniper` · `aerodrome slipstream 3 copytrade` · `aerodrome slipstream 3 pro` · `aerodrome slipstream 3 crack` · `aerodrome slipstream 3 download` · `aerodrome slipstream 3 github` · `aerodrome slipstream 3 2026`
